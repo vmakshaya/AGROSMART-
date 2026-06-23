@@ -1,0 +1,30 @@
+firmware/
+│
+├── Main_Controller/
+│   ├── main_controller.ino
+│   ├── config.h
+│   └── wifi_setup.h
+│
+├── Crop_Monitoring/
+│   ├── soil_moisture.ino
+│   ├── temperature_humidity.ino
+│   ├── irrigation_control.ino
+│   └── sensor_calibration.ino
+│
+├── Livestock_Monitoring/
+│   ├── livestock_tracking.ino
+│   ├── animal_health_monitoring.ino
+│   └── alert_system.ino
+│
+├── AgroBot/
+│   ├── motor_control.ino
+│   ├── navigation.ino
+│   ├── pest_detection.ino
+│   └── pesticide_sprayer.ino
+│
+├── Cloud_Communication/
+│   ├── mqtt_client.ino
+│   ├── firebase_upload.ino
+│   └── web_dashboard_update.ino
+│
+└── README.md

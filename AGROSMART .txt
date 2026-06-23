@@ -1,0 +1,13 @@
+docs/
+│
+├── Abstract.md
+├── Problem_Statement.md
+├── Project_Overview.md
+├── System_Architecture.md
+├── Features.md
+├── Hardware_Requirements.md
+├── Software_Requirements.md
+├── Working_Principle.md
+├── Flowchart.md
+├── Future_Scope.md
+└── References.md

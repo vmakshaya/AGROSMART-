@@ -1,0 +1,37 @@
+Firmware Details
+
+This folder contains the embedded firmware for AgroSmart.
+
+Modules:
+1. Crop Monitoring
+   - Soil moisture sensing
+   - Temperature and humidity monitoring
+   - Automated irrigation control using solenoid valves
+
+2. Livestock Monitoring
+   - Animal status monitoring
+   - Health parameter tracking
+   - Alert generation
+
+3. AgroBot
+   - Autonomous movement
+   - Pest detection
+   - Precision pesticide spraying
+
+4. Cloud Communication
+   - Sensor data transmission
+   - Dashboard updates
+   - Remote monitoring
+
+Controller:
+- ESP32
+
+Programming Language:
+- Embedded C / Arduino Framework
+
+Communication:
+- Wi-Fi
+- MQTT / HTTP
+
+Purpose:
+To collect sensor data, control field devices, automate farm operations, and communicate with the AgroSmart web platform.
